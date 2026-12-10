@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Students | SkillSwap</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body class="auth-body">
+
+    <!-- Navigation Bar -->
+    <header class="auth-navbar">
+
+        <a href="dashboard.html" class="logo">
+            <span class="logo-icon">S</span>
+            SkillSwap<span class="dot">.</span>
+        </a>
+
+        <div class="nav-actions">
+
+            <a href="requests.html" class="btn btn-primary">
+                My Requests →
+            </a>
+
+            <a href="dashboard.html" class="login-link">
+                Back to Dashboard
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Explore Students Section -->
+    <main class="explore-container">
+
+        <section class="explore-heading">
+
+            <span class="eyebrow">SKILLS COMMUNITY</span>
+
+            <h1>Explore <span>Students.</span></h1>
+
+            <p>
+                Discover talented students, exchange skills
+                and grow together.
+            </p>
+
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="explore-controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search students by name..."
+            >
+
+            <select id="skillFilter">
+                <option value="">All Skills</option>
+            </select>
+
+        </section>
+
+        <!-- Student Count -->
+        <p id="studentCount">Loading students...</p>
+
+        <!-- Student Cards -->
+        <section
+            id="studentGrid"
+            class="student-grid">
+        </section>
+
+        <!-- Empty State -->
+        <p id="emptyMessage" hidden>
+            No students found. Try another search.
+        </p>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/explore.js"></script>
+
+</body>
+</html>

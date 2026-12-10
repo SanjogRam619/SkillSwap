@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillSwap | Student Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- NAVIGATION -->
+    <header class="auth-navbar dashboard-navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">S</span>
+            SkillSwap<span class="dot">.</span>
+        </a>
+
+        <div class="nav-actions">
+
+            <a href="explore.html" class="btn btn-primary">
+                Explore Students →
+            </a>
+
+            <a href="requests.html" class="btn dashboard-request-btn">
+                My Requests
+            </a>
+
+            <button id="logoutBtn" class="btn dashboard-logout">
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- DASHBOARD CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- WELCOME SECTION -->
+        <section class="dashboard-hero">
+
+            <span class="dashboard-eyebrow">
+                ✦ STUDENT WORKSPACE
+            </span>
+
+            <h1>
+                Welcome, <span id="welcomeName">Student</span>! 👋
+            </h1>
+
+            <p>
+                Your skills, your community, your growth.
+                Make the most of your SkillSwap journey.
+            </p>
+
+        </section>
+
+
+        <!-- DASHBOARD CARDS -->
+        <section class="dashboard-grid">
+
+            <!-- PROFILE CARD -->
+            <article class="dashboard-card profile-card">
+
+                <div class="card-top-accent"></div>
+
+                <div class="profile-card-header">
+
+                    <div class="profile-avatar">
+                        S
+                    </div>
+
+                    <div class="profile-heading-text">
+                        <span class="card-eyebrow">STUDENT PROFILE</span>
+                       <h2 id="profileName">Student's Profile</h2>
+                        <p>Your personal student information</p>
+                    </div>
+
+                </div>
+
+                <div class="card-divider"></div>
+
+                <h3 class="section-heading">
+                    Personal Information
+                </h3>
+
+                <div class="profile-details">
+
+                    <div class="detail-item">
+
+                        <span class="detail-icon">✉</span>
+
+                        <div>
+                            <span class="detail-label">
+                                EMAIL ADDRESS
+                            </span>
+
+                            <p id="studentEmail">Loading...</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span class="detail-icon">⌂</span>
+
+                        <div>
+                            <span class="detail-label">
+                                COLLEGE
+                            </span>
+
+                            <p id="collegeName">Loading...</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-footer">
+
+                    <span class="status-dot"></span>
+
+                    <span>Active Student Profile</span>
+
+                    <span class="verified-symbol">✓</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- SKILLS CARD -->
+            <article class="dashboard-card skills-card">
+
+                <div class="card-top-accent skills-accent"></div>
+
+                <div class="skills-card-heading">
+
+                    <span class="card-eyebrow">YOUR LEARNING JOURNEY</span>
+
+                    <h2>My Skills</h2>
+
+                    <p>
+                        Your knowledge. Your next opportunity.
+                    </p>
+
+                </div>
+
+
+                <!-- TEACH SKILLS -->
+                <div class="skill-panel teach-panel">
+
+                    <div class="skill-panel-heading">
+
+                        <span class="skill-icon teach-icon">
+                            ↗
+                        </span>
+
+                        <div>
+                            <span class="skill-category">
+                                SHARE YOUR KNOWLEDGE
+                            </span>
+
+                            <h3>Skills I Can Teach</h3>
+                        </div>
+
+                    </div>
+
+                    <p id="teachSkills">Loading...</p>
+
+                </div>
+
+
+                <!-- LEARN SKILLS -->
+                <div class="skill-panel learn-panel">
+
+                    <div class="skill-panel-heading">
+
+                        <span class="skill-icon learn-icon">
+                            ✦
+                        </span>
+
+                        <div>
+                            <span class="skill-category">
+                                EXPAND YOUR KNOWLEDGE
+                            </span>
+
+                            <h3>Skills I Want to Learn</h3>
+                        </div>
+
+                    </div>
+
+                    <p id="learnSkills">Loading...</p>
+
+                </div>
+
+
+                <a href="explore.html" class="skill-explore-link">
+                    Discover students and exchange skills
+                    <span>→</span>
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

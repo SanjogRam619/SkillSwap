@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillSwap | Welcome Back</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body.login-page {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Inter', sans-serif;
+            background: #f5f4ff;
+            color: #19172e;
+        }
+
+        .login-navbar {
+            height: 76px;
+            padding: 0 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            border-bottom: 1px solid #eeeaf8;
+        }
+
+        .login-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            font-size: 25px;
+            font-weight: 800;
+            color: #19172e;
+        }
+
+        .login-logo-icon {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            background: #6954e8;
+            color: white;
+            border-radius: 12px;
+            font-size: 24px;
+        }
+
+        .login-logo span:last-child {
+            color: #6954e8;
+        }
+
+        .register-nav {
+            text-decoration: none;
+            color: #6954e8;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .login-main {
+            min-height: calc(100vh - 76px);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 45px 7%;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .login-hero {
+            padding: 35px;
+        }
+
+        .hero-tag {
+            color: #6954e8;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .login-hero h1 {
+            font-size: clamp(36px, 4vw, 55px);
+            line-height: 1.2;
+            margin: 22px 0;
+            letter-spacing: -2px;
+        }
+
+        .login-hero h1 span {
+            color: #6954e8;
+        }
+
+        .login-hero > p {
+            color: #77758b;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 480px;
+        }
+
+        .hero-features {
+            display: grid;
+            gap: 16px;
+            margin-top: 35px;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            color: #4c4964;
+            font-weight: 600;
+        }
+
+        .feature-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: #e9e5ff;
+            display: grid;
+            place-items: center;
+            color: #6954e8;
+        }
+
+        .login-card {
+            background: white;
+            width: 100%;
+            max-width: 470px;
+            padding: 42px;
+            border-radius: 22px;
+            box-shadow: 0 18px 55px rgba(48, 35, 100, 0.09);
+            justify-self: center;
+        }
+
+        .login-card h2 {
+            font-size: 30px;
+            margin: 0 0 10px;
+            letter-spacing: -1px;
+        }
+
+        .login-subtitle {
+            color: #88869a;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .login-form label {
+            font-size: 13px;
+            font-weight: 700;
+            margin-top: 10px;
+        }
+
+        .login-form input {
+            width: 100%;
+            height: 50px;
+            padding: 0 15px;
+            border: 1px solid #e4e1ed;
+            border-radius: 10px;
+            outline: none;
+            font-family: inherit;
+            font-size: 14px;
+            background: #fcfbff;
+            transition: .2s;
+        }
+
+        .login-form input:focus {
+            border-color: #6954e8;
+            box-shadow: 0 0 0 3px rgba(105, 84, 232, .12);
+            background: white;
+        }
+
+        .login-submit {
+            height: 52px;
+            margin-top: 22px;
+            border: none;
+            border-radius: 10px;
+            background: #6954e8;
+            color: white;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .login-submit:hover {
+            background: #5540d0;
+            transform: translateY(-2px);
+        }
+
+        .login-submit:disabled {
+            opacity: .65;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        #loginMessage {
+            min-height: 18px;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .login-footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 13px;
+            color: #858297;
+        }
+
+        .login-footer a {
+            color: #6954e8;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .login-note {
+            text-align: center;
+            font-size: 11px;
+            color: #aaa7b7;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 850px) {
+            .login-main {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 35px 5%;
+            }
+
+            .login-hero {
+                text-align: center;
+                padding: 10px;
+            }
+
+            .login-hero > p {
+                margin: auto;
+            }
+
+            .hero-features {
+                display: none;
+            }
+
+            .login-card {
+                max-width: 500px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .login-navbar {
+                padding: 0 5%;
+            }
+
+            .login-main {
+                padding: 25px 16px;
+            }
+
+            .login-card {
+                padding: 28px 22px;
+            }
+
+            .login-hero h1 {
+                font-size: 34px;
+            }
+
+            .login-card h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body class="login-page">
+
+    <!-- Navigation -->
+    <header class="login-navbar">
+
+        <a href="index.html" class="login-logo">
+            <span class="login-logo-icon">S</span>
+            SkillSwap<span>.</span>
+        </a>
+
+        <a href="register.html" class="register-nav">
+            Create Account →
+        </a>
+
+    </header>
+
+    <!-- Main Login Section -->
+    <main class="login-main">
+
+        <!-- Left Branding Section -->
+        <section class="login-hero">
+
+            <span class="hero-tag">WELCOME TO SKILLSWAP</span>
+
+            <h1>
+                Learn Together.<br>
+                <span>Grow Together.</span>
+            </h1>
+
+            <p>
+                Your skills have value. Connect with fellow students,
+                share your knowledge and discover new opportunities
+                through peer-to-peer learning.
+            </p>
+
+            <div class="hero-features">
+
+                <div class="hero-feature">
+                    <span class="feature-icon">✓</span>
+                    Discover talented students
+                </div>
+
+                <div class="hero-feature">
+                    <span class="feature-icon">↗</span>
+                    Exchange valuable skills
+                </div>
+
+                <div class="hero-feature">
+                    <span class="feature-icon">★</span>
+                    Learn and grow together
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Login Form -->
+        <section class="login-card">
+
+            <h2>Welcome Back! 👋</h2>
+
+            <p class="login-subtitle">
+                Log in to continue your skill exchange journey.
+            </p>
+
+            <form id="loginForm" class="login-form">
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your registered email"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <p id="loginMessage" role="status" aria-live="polite"></p>
+
+                <button type="submit"
+                        class="login-submit">
+                    Login to SkillSwap →
+                </button>
+
+            </form>
+
+            <div class="login-footer">
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </div>
+
+            <p class="login-note">
+                © 2026 SkillSwap. Learn. Share. Grow.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/login.js"></script>
+
+</body>
+</html>

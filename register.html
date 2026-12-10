@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join SkillSwap | Create Account</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-body">
+
+    <header class="auth-navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">S</span>
+            SkillSwap<span class="dot">.</span>
+        </a>
+        <a href="login.html" class="login-link">
+            Already have an account? <strong>Log in</strong>
+        </a>
+    </header>
+
+    <main class="auth-container">
+
+        <section class="auth-info">
+            <span class="eyebrow">JOIN THE COMMUNITY</span>
+            <h1>Share what you know.<br>
+                <span>Discover what you don't.</span>
+            </h1>
+            <p>
+                Connect with students, exchange valuable skills
+                and make learning a collaborative experience.
+            </p>
+
+            <div class="auth-benefits">
+                <div>✓ Learn from fellow students</div>
+                <div>✓ Share your knowledge</div>
+                <div>✓ Build meaningful connections</div>
+            </div>
+        </section>
+
+        <section class="auth-card">
+
+            <div class="auth-card-heading">
+                <h2>Create your account</h2>
+                <p>Start your skill exchange journey today.</p>
+            </div>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">College Email</label>
+                    <input type="email" id="email"
+                        placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="college">College Name</label>
+                    <input type="text" id="college"
+                        placeholder="Enter your college name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="teachSkills">Skills I Can Teach</label>
+                    <input type="text" id="teachSkills"
+                        placeholder="Python, Photoshop, Excel" required>
+                    <small>Separate multiple skills with commas.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="learnSkills">Skills I Want to Learn</label>
+                    <input type="text" id="learnSkills"
+                        placeholder="UI/UX, Java, Communication" required>
+                    <small>Separate multiple skills with commas.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+    placeholder="Create a password"
+    minlength="6"
+    autocomplete="new-password"
+    required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                     <input type="password" id="confirmPassword"
+    placeholder="Re-enter your password"
+    autocomplete="new-password"
+    required>
+                </div>
+
+                <label class="terms">
+                    <input type="checkbox" id="terms" required>
+                    <span>I agree to the terms and conditions.</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary auth-submit">
+                    Create Account →
+                </button>
+
+                <p id="registerMessage" class="form-message"></p>
+
+            </form>
+
+            <div class="auth-footer">
+                Already a member? <a href="login.html">Log in here</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/register.js"></script>
+
+</body>
+</html>

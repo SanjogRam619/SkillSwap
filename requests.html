@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap | Exchange Requests</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .requests-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 25px;
+        }
+
+        .request-section {
+            margin: 35px 0;
+        }
+
+        .request-card {
+            background: white;
+            padding: 22px;
+            margin: 15px 0;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.06);
+        }
+
+        .request-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 18px;
+            flex-wrap: wrap;
+        }
+
+        .accept-btn {
+            background: #16a34a;
+            color: white;
+            border: 0;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .reject-btn {
+            background: #dc2626;
+            color: white;
+            border: 0;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .request-status {
+            font-weight: bold;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body class="requests-page">
+
+    <header class="auth-navbar">
+        <a href="dashboard.html" class="logo">
+            <span class="logo-icon">S</span>
+            SkillSwap<span class="dot">.</span>
+        </a>
+
+        <a href="explore.html" class="btn btn-primary">
+            Explore Students
+        </a>
+    </header>
+
+    <main class="requests-container">
+        <h1>Exchange Requests</h1>
+        <p>Manage your skill exchange connections.</p>
+
+        <section class="request-section">
+            <h2>Incoming Requests</h2>
+            <div id="incomingRequests">Loading requests...</div>
+        </section>
+
+        <section class="request-section">
+            <h2>Sent Requests</h2>
+            <div id="outgoingRequests">Loading requests...</div>
+        </section>
+    </main>
+
+    <script type="module" src="js/requests.js"></script>
+
+</body>
+</html>
