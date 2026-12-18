@@ -1,12 +1,16 @@
 # SkillSwap – Peer-to-Peer Student Skill Exchange Platform
 
-\<p align="center">   \<b>Learn Together. Share Skills. Grow Together.\</b> \</p>
+<p align="center">
+  <strong>Learn Together. Share Skills. Grow Together.</strong>
+</p>
 
-\<p align="center">   A platform that connects students to exchange knowledge, discover new skills, and learn collaboratively. \</p>
+<p align="center">
+  A platform that connects students to exchange knowledge, discover new skills, and learn collaboratively.
+</p>
 
-\<p align="center">   \<a href="[https://skillswap-delta-puce.vercel.app/](https://skillswap-delta-puce.vercel.app/)">Live Demo\</a> •   \<a href="[https://github.com/SanjogRam619/SkillSwap](https://github.com/SanjogRam619/SkillSwap)">GitHub Repository\</a> \</p>
-
----
+<p align="center">
+  [🌐 Live Demo](https://skillswap-delta-puce.vercel.app/) | [💻 GitHub Repository](https://github.com/SanjogRam619/SkillSwap)
+</p>
 
 ## 📌 Project Overview
 
